@@ -2,7 +2,7 @@
 
 Data Analyst focused on translating complex data into clear business decisions.
 
-- 🔭 Working on **E-commerce & Logistics Analysis**
+- 🔭 Working on **Working on Business & Decision-Driven Data Analysis**
 - 🛠 Building **AI Multi-Agent Reporting Pipelines**
 - 💬 Ask me about **Python, SQL, and Business Metrics**
 - 📝 Writing tech & analysis logs on [Tistory Blog](https://datamaster5184.tistory.com)
